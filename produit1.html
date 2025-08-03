@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Détails du Produit 1</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .produit-container {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      width: 80%;
+      max-width: 600px;
+      margin: auto;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+
+    .produit-container img {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+
+    .produit-container h1 {
+      margin-bottom: 10px;
+    }
+
+    form {
+      margin-top: 20px;
+    }
+
+    input[type="number"] {
+      padding: 8px;
+      width: 80px;
+      font-size: 16px;
+    }
+
+    input[type="submit"] {
+      background-color: #28a745;
+      color: white;
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #218838;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="produit-container">
+    <img src="image1.jpg" alt="Image du produit 1">
+    <h1>Produit 1</h1>
+    <p><strong>Description :</strong> Ce produit est parfait pour une utilisation quotidienne. Il est naturel, doux et efficace.</p>
+    <p><strong>Prix :</strong> 1200 DA</p>
+
+    <form action="commande.php" method="POST">
+      <label for="quantite">Quantité :</label>
+      <input type="number" name="quantite" id="quantite" min="1" value="1" required>
+      <br><br>
+      <input type="submit" value="Passer la commande">
+    </form>
+  </div>
+
+</body>
+</html>
